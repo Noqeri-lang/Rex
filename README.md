@@ -1,4 +1,4 @@
-# Rex (noqeri-regex)
+# Rex
 
 **Regular expressions.**
 
