@@ -1,6 +1,10 @@
-# noqeri-regex
+# Rex ()
 
-Part of the Noqeri project ecosystem.
+**Regular expressions.**
+
+## Overview
+
+Rex provides regular-expression parsing, compilation, matching, and replacement functionality.
 
 ## License
 
